@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — MyPlan</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 48px 24px; line-height: 1.65; color: #1c1c1e; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { background: #000; color: #f2f2f7; } a { color: #60a5fa; } }
+  h1 { font-size: 32px; letter-spacing: -0.5px; margin: 0 0 8px; }
+  h2 { font-size: 22px; margin-top: 40px; margin-bottom: 12px; letter-spacing: -0.3px; }
+  h3 { font-size: 17px; margin-top: 28px; margin-bottom: 8px; }
+  .lead { color: #687076; font-size: 16px; margin: 0 0 32px; }
+  ul { padding-left: 24px; }
+  li { margin-bottom: 6px; }
+  .back { display: inline-block; margin-bottom: 24px; color: #3478f6; text-decoration: none; font-size: 14px; }
+  .contact-card { background: #f5f5f7; border-radius: 12px; padding: 20px 24px; margin: 16px 0 32px; }
+  @media (prefers-color-scheme: dark) { .contact-card { background: #1c1c1e; } }
+  .contact-card a { font-size: 18px; font-weight: 600; color: #3478f6; text-decoration: none; }
+  footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e6e8eb; font-size: 13px; color: #687076; }
+  @media (prefers-color-scheme: dark) { footer { border-top-color: #2e3134; } }
+</style>
+</head>
+<body>
+  <a href="./" class="back">← Back</a>
+  <h1>Support</h1>
+  <p class="lead">Questions, bugs, feature requests, or feedback — I'd love to hear from you.</p>
+
+  <h2>Email</h2>
+  <div class="contact-card">
+    <a href="mailto:awittmann.tech@gmail.com">awittmann.tech@gmail.com</a>
+  </div>
+  <p>I typically reply within 48 hours. When reporting a bug, please include your iPhone model, iOS version, and a brief description of what you were doing when it happened.</p>
+
+  <h2>Common questions</h2>
+
+  <h3>How do I restore my Pro subscription on a new device?</h3>
+  <p>Open the app, go to <strong>Settings → MyPlan Pro</strong>, and tap <strong>Restore Purchases</strong>. As long as you're signed into the same Apple ID that made the original purchase, your subscription will reactivate.</p>
+
+  <h3>How do I delete all my data?</h3>
+  <p>Go to <strong>Settings → Privacy → Clear All Data</strong>. This permanently removes everything stored on your device, including saved Canvas tokens, AI keys, and downloaded AI models. There is no server-side account to delete because MyPlan does not have one.</p>
+
+  <h3>How do I connect Canvas?</h3>
+  <p>Go to <strong>Settings → Integrations → Canvas</strong>. You'll need your school's Canvas URL (e.g. <code>school.instructure.com</code>) and a personal access token, which you can generate from <code>&lt;your-school&gt;.instructure.com/profile/settings</code>. Tokens are stored in the iOS Keychain and only sent to your school's Canvas server.</p>
+
+  <h3>How do I download an on-device AI model?</h3>
+  <p>Go to <strong>Settings → AI → Download Model</strong>. The smallest option (Llama 3.2 1B) is around 810 MB and runs on any modern iPhone. Models are stored locally and used entirely on-device — nothing is sent to a server.</p>
+
+  <h3>Where is my data stored?</h3>
+  <p>All your data lives on your device. MyPlan does not have user accounts or a backend server. See the <a href="./privacy.html">Privacy Policy</a> for full details on the optional third-party services (RevenueCat, Anthropic, Canvas) and what data they receive when you opt in.</p>
+
+  <h2>Useful links</h2>
+  <ul>
+    <li><a href="./privacy.html">Privacy Policy</a></li>
+    <li><a href="./terms.html">Terms of Use</a></li>
+  </ul>
+
+  <footer>
+    MyPlan is built and supported by Andrew Wittmann.
+  </footer>
+</body>
+</html>
